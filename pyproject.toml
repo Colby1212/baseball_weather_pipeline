@@ -1,0 +1,24 @@
+[project]
+name = "baseball-weather-pipeline"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Colby Ma",email = "Colbyma12@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pybaseball (>=2.2.7,<3.0.0)",
+    "requests (>=2.34.2,<3.0.0)",
+    "pandas (>=3.1.2,<4.0.0)",
+    "pyarrow (>=26.0.1,<27.0.0)",
+    "psycopg2-binary (>=2.9.13,<3.0.0)",
+    "python-dotenv (>=1.2.4,<2.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "baseball_weather_pipeline", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
